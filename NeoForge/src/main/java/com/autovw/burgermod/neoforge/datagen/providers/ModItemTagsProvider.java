@@ -15,9 +15,9 @@ import java.util.concurrent.CompletableFuture;
  */
 public class ModItemTagsProvider extends ItemTagsProvider
 {
-    public ModItemTagsProvider(PackOutput packOutput, CompletableFuture<HolderLookup.Provider> lookupProvider, String modId)
+    public ModItemTagsProvider(PackOutput packOutput, CompletableFuture<HolderLookup.Provider> lookupProvider)
     {
-        super(packOutput, lookupProvider, modId);
+        super(packOutput, lookupProvider);
     }
 
     @Override

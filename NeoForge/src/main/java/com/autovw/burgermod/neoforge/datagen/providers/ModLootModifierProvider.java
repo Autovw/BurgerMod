@@ -15,9 +15,9 @@ import java.util.concurrent.CompletableFuture;
  */
 public class ModLootModifierProvider extends GlobalLootModifierProvider
 {
-    public ModLootModifierProvider(PackOutput output, CompletableFuture<HolderLookup.Provider> registries, String modId)
+    public ModLootModifierProvider(PackOutput output, CompletableFuture<HolderLookup.Provider> registries)
     {
-        super(output, registries, modId);
+        super(output, registries);
     }
 
     @Override

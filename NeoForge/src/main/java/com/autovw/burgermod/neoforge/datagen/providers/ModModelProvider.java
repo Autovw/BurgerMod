@@ -24,9 +24,9 @@ import java.util.Optional;
  */
 public class ModModelProvider extends ModelProvider
 {
-    public ModModelProvider(PackOutput output, String modId)
+    public ModModelProvider(PackOutput output)
     {
-        super(output, modId);
+        super(output);
     }
 
     @Override
