@@ -21,13 +21,13 @@ Visit the Burger Mod Wiki on GitHub, where you can find everything you need to k
 [[dependencies.burgermod]]
     modId="neoforge"
     type="required"
-    versionRange="[26.4.0.17-beta,)"
+    versionRange="[26.4.1.0-beta,)"
     ordering="NONE"
     side="BOTH"
 [[dependencies.burgermod]]
     modId="minecraft"
     type="required"
-    versionRange="[26.4]"
+    versionRange="[26.4.1]"
     ordering="NONE"
     side="BOTH"
 
